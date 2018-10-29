@@ -1,0 +1,1 @@
+![](https://i1.wp.com/petermcclory.com/_new/wp-content/uploads/2016/05/squared-level-and-collision-platforms-layout.jpg)
